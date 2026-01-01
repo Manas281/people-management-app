@@ -1,0 +1,14 @@
+<h2>Edit Person</h2>
+
+<form *ngIf="person">
+  <label>Name</label>
+  <input [(ngModel)]="person.name" name="name">
+
+  <label>Email</label>
+  <input [(ngModel)]="person.email" name="email">
+
+  <label>Phone</label>
+  <input [(ngModel)]="person.phone" name="phone">
+
+  <button type="button" (click)="updatePerson()">Update</button>
+</form>
